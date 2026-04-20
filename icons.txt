@@ -1,0 +1,122 @@
+<!-- ✔ Check / Tick -->
+<i class="fas fa-check"></i>
+
+<!-- 🏠 Home -->
+<i class="fas fa-home"></i>
+
+<!-- 🏢 Building / Grid -->
+<i class="fas fa-th"></i>
+
+<!-- 📋 List / Menu -->
+<i class="fas fa-bars"></i>
+
+<!-- 🏪 Store / Shop -->
+<i class="fas fa-store"></i>
+
+<!-- 🌲 Tree / Nature -->
+<i class="fas fa-tree"></i>
+
+<!-- 📖 Open Book -->
+<i class="fas fa-book-open"></i>
+
+<!-- ➡ Arrow Right -->
+<i class="fas fa-arrow-right"></i>
+
+<!-- 📈 Chart / Analytics -->
+<i class="fas fa-chart-line"></i>
+
+<!-- 📄 File / Document -->
+<i class="fas fa-file-alt"></i>
+
+<!-- ✂ Scissors / Cut -->
+<i class="fas fa-cut"></i>
+
+<!-- 📍 Location Pin -->
+<i class="fas fa-map-marker-alt"></i>
+
+<!-- 🔍 Search -->
+<i class="fas fa-search"></i>
+
+<!-- ❤ Heart / Favorite -->
+<i class="fas fa-heart"></i>
+
+<!-- 📷 Camera -->
+<i class="fas fa-camera"></i>
+
+<!-- 💲 Dollar / Price -->
+<i class="fas fa-dollar-sign"></i>
+
+<!-- 🔑 Key -->
+<i class="fas fa-key"></i>
+
+<!-- 📃 List / Tasks -->
+<i class="fas fa-list-alt"></i>
+
+<!-- 🧮 Calculator -->
+<i class="fas fa-calculator"></i>
+
+<!-- 🤝 Handshake / Deal -->
+<i class="fas fa-handshake"></i>
+
+<!-- 👥 Team / Users -->
+<i class="fas fa-users"></i>
+
+<!-- 🗺 Map -->
+<i class="fas fa-map"></i>
+
+<!-- 🛡 Shield / Security -->
+<i class="fas fa-shield-alt"></i>
+
+<!-- 🔧 Tools / Settings -->
+<i class="fas fa-tools"></i>
+
+<!-- 🥧 Chart Pie -->
+<i class="fas fa-chart-pie"></i>
+
+<!-- 📸 Instagram-style Camera -->
+<i class="fas fa-camera-retro"></i>
+
+<!-- ⚙ Settings / Gear -->
+<i class="fas fa-cog"></i>
+
+<!-- ⭐ Star / Favorite -->
+<i class="fas fa-star"></i>
+
+<!-- ◀ Arrow Left -->
+<i class="fas fa-chevron-left"></i>
+
+<!-- ▶ Arrow Right -->
+<i class="fas fa-chevron-right"></i>
+
+<!-- 📞 Phone -->
+<i class="fas fa-phone"></i>
+
+<!-- ✉ Email / Envelope -->
+<i class="fas fa-envelope"></i>
+
+<!-- 💬 Chat / Message -->
+<i class="fas fa-comment-dots"></i>
+
+<!-- 📱 Phone Call -->
+<i class="fas fa-phone-alt"></i>
+
+<!-- 🕐 Clock / Time -->
+<i class="fas fa-clock"></i>
+
+<!-- Facebook -->
+<i class="fab fa-facebook-f"></i>
+
+<!-- Twitter / X -->
+<i class="fab fa-twitter"></i>
+
+<!-- Instagram -->
+<i class="fab fa-instagram"></i>
+
+<!-- LinkedIn -->
+<i class="fab fa-linkedin-in"></i>
+
+<!-- YouTube -->
+<i class="fab fa-youtube"></i>
+
+<!-- ✈ Send / Telegram -->
+<i class="fas fa-paper-plane"></i>
